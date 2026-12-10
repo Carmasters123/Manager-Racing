@@ -76,6 +76,9 @@ const eras = {
   2025: {},
 
   2026: {
+    season: 2026,
+    name: "Formula 1 2026",
+
     teams: [
       { name: "McLaren" },
       { name: "Ferrari" },
@@ -88,6 +91,86 @@ const eras = {
       { name: "Audi" },
       { name: "Racing Bulls" },
       { name: "Cadillac" }
-    ]
+    ],
+
+    drivers: [
+      { name: "Lando Norris", team: "McLaren" },
+      { name: "Oscar Piastri", team: "McLaren" },
+
+      { name: "Charles Leclerc", team: "Ferrari" },
+      { name: "Lewis Hamilton", team: "Ferrari" },
+
+      { name: "George Russell", team: "Mercedes" },
+      { name: "Kimi Antonelli", team: "Mercedes" },
+
+      { name: "Max Verstappen", team: "Red Bull" },
+      { name: "Isack Hadjar", team: "Red Bull" },
+
+      { name: "Fernando Alonso", team: "Aston Martin" },
+      { name: "Lance Stroll", team: "Aston Martin" },
+
+      { name: "Pierre Gasly", team: "Alpine" },
+      { name: "Franco Colapinto", team: "Alpine" },
+
+      { name: "Esteban Ocon", team: "Haas" },
+      { name: "Oliver Bearman", team: "Haas" },
+
+      { name: "Carlos Sainz", team: "Williams" },
+      { name: "Alexander Albon", team: "Williams" },
+
+      { name: "Nico Hulkenberg", team: "Audi" },
+      { name: "Gabriel Bortoleto", team: "Audi" },
+
+      { name: "Liam Lawson", team: "Racing Bulls" },
+      { name: "Arvid Lindblad", team: "Racing Bulls" },
+
+      { name: "Sergio Perez", team: "Cadillac" },
+      { name: "Valtteri Bottas", team: "Cadillac" }
+    ],
+
+    tracks: [
+      "Australia",
+      "China",
+      "Japan",
+      "Bahrain",
+      "Saudi Arabia",
+      "Miami",
+      "Emilia Romagna",
+      "Monaco",
+      "Spain",
+      "Canada",
+      "Austria",
+      "Great Britain",
+      "Belgium",
+      "Hungary",
+      "Netherlands",
+      "Italy",
+      "Azerbaijan",
+      "Singapore",
+      "United States",
+      "Mexico City",
+      "Brazil",
+      "Las Vegas",
+      "Qatar",
+      "Abu Dhabi"
+    ],
+
+    currentRound: 1,
+    currentTrack: "Australia",
+
+    player: {
+      team: null,
+      money: 0
+    },
+
+    standings: [],
+    constructorsStandings: [],
+
+    raceHistory: [],
+    news: [],
+    contracts: [],
+    sponsors: [],
+
+    seasonFinished: false
   }
 };
