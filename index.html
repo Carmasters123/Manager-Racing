@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Motorsport Manager</title>
+<style>
+body{
+font-family:Arial,sans-serif;
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+}
+button{
+padding:10px 20px;
+font-size:18px;
+margin:10px;
+cursor:pointer;
+}
+.card{
+background:#222;
+padding:20px;
+border-radius:10px;
+max-width:500px;
+margin:auto;
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+<h1>Motorsport Manager</h1>
+
+<p>Team Money: $<span id="money">5000000</span></p>
+
+<p>Car Rating: <span id="car">50</span></p>
+
+<button onclick="upgradeCar()">Upgrade Car</button>
+<button onclick="runRace()">Run Race</button>
+
+<p id="result"></p>
+</div>
+
+<script>
+let money = 5000000;
+let car = 50;
+
+function updateDisplay() {
+document.getElementById("money").innerText = money;
+document.getElementById("car").innerText = car;
+}
+
+function upgradeCar() {
+if(money >= 500000){
+money -= 500000;
+car += 5;
+updateDisplay();
+}
+}
+
+function runRace() {
+let prize = Math.floor(Math.random() * car * 1000);
+
+money += prize;
+
+document.getElementById("result").innerText =
+"You earned $" + prize + " from the race.";
+
+updateDisplay();
+}
+
+updateDisplay();
+</script>
+
